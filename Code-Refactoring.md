@@ -1,0 +1,1 @@
+1. Las variables no deben ser validadas con null para ello se debe emplear las funciones para determinar si han sido definidas tal como isset()y la funcion  is_null para comprobar que una variable es NULL 
