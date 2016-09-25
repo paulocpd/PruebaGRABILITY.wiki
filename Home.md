@@ -5,6 +5,7 @@ PruebaGRABILITY DOCUMENTACIÓN
 
 2. El archivo file_input.php se encarga de interactuar con el usuario, el Route Disecciona a el controlador que finalmente ejecuta el código pasando los parámetros a la vista view("file_output".php);
 
-3. Se tienen prueba unitaria cubeTest.php  OK (1 test, 3 assertions)
+3. Se tienen prueba unitaria cubeTest.php  OK (1 test, 3 assertions).
+
 
 
