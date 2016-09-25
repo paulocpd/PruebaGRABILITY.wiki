@@ -5,7 +5,3 @@ El archivo file_input.php se encarga de interactuar con el usuario, el Route Dir
 Se tienen prueba unitaria cubeTest.php OK (1 test, 3 assertions).
 
 
-
-
-
-1. Las variables no deben ser validadas con null para ello se debe emplear las funciones para determinar si han sido definidas tal como isset()y la funcion  is_null para comprobar que una variable es NULL 
